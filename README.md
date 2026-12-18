@@ -2,7 +2,7 @@
 
 I'm training to become a **.NET systems developer** at TUC Yrkeshögskola in Linköping, Sweden. Graduating May 2027.
 
-🔎 **Currently doing LIA 2 internship** (December 2026 – May 2027) distans.
+🔎 **Currently doing LIA 2 internship** (December 2026 – May 2027) on remote.
 
 ### What I work with
 
